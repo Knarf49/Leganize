@@ -10,7 +10,7 @@
     "build": "next build",
     "start": "tsx server.ts",
     "lint": "eslint",
-    "test:risk": "tsx test-risk-detector.ts",
+    "test:risk": "tsx test/test-risk-detector.ts",
     "test:summary": "tsx test/test-summary.ts",
     "postinstall": "prisma generate"
   },
